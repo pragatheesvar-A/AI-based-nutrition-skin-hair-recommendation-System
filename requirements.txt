@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib
+seaborn
+streamlit-lottie
+streamlit-option-menu
+opencv-python
+tensorflow
+mediapipe
+google-generativeai
+sqlite3

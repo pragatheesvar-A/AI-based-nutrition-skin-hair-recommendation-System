@@ -1,0 +1,31 @@
+Name,Category,Calories,Protein,Carbs,Fat,Sugar,Fiber,Sodium,Potassium,Goal_WeightLoss,Goal_MuscleGain,Goal_SkinHair,Condition_Diabetes_Friendly,Condition_BP_Friendly
+Oats,Carbohydrates,389,16.9,66.3,6.9,0,10.6,2,429,Yes,Yes,Yes,Yes,Yes
+Grilled Chicken Breast,Protein,165,31,0,3.6,0,0,74,256,Yes,Yes,No,Yes,Yes
+Quinoa,Carbohydrates,120,4.4,21.3,1.9,0.9,2.8,7,172,Yes,Yes,Yes,Yes,Yes
+Salmon,Protein,208,20,0,13,0,0,59,363,No,Yes,Yes,Yes,Yes
+Spinach,Vegetables,23,2.9,3.6,0.4,0.4,2.2,79,558,Yes,No,Yes,Yes,Yes
+Sweet Potato,Carbohydrates,86,1.6,20.1,0.1,4.2,3,55,337,Yes,No,Yes,Yes,Yes
+Greek Yogurt,Protein,59,10,3.6,0.4,3.2,0,36,141,Yes,Yes,Yes,Yes,Yes
+Almonds,Fats,579,21.2,21.7,49.9,44.,12.5,1,705,No,Yes,Yes,Yes,Yes
+Broccoli,Vegetables,34,2.8,6.6,0.4,1.7,2.6,33,316,Yes,No,Yes,Yes,Yes
+Avocado,Fats,160,2,8.5,14.7,0.7,6.7,7,485,No,No,Yes,Yes,Yes
+Brown Rice,Carbohydrates,111,2.6,23,0.9,0.4,1.8,5,43,Yes,Yes,No,Yes,Yes
+Eggs,Protein,155,13,1.1,11,1.1,0,124,126,No,Yes,Yes,Yes,No
+Black Beans,Protein,132,8.9,23.7,0.5,0.3,8.7,1,355,Yes,Yes,No,Yes,Yes
+Tuna,Protein,132,28,0,1.3,0,0,44,338,Yes,Yes,No,Yes,Yes
+Chickpeas,Protein,164,8.9,27.4,2.6,4.8,7.6,24,291,Yes,Yes,No,Yes,Yes
+Walnuts,Fats,654,15.2,13.7,65.2,2.6,6.7,2,441,No,Yes,Yes,Yes,Yes
+Blueberries,Fruits,57,0.7,14.5,0.3,10,2.4,1,77,Yes,No,Yes,No,Yes
+Oranges,Fruits,47,0.9,11.8,0.1,9.4,2.4,0,181,Yes,No,Yes,No,Yes
+Cottage Cheese,Protein,98,11,3.4,4.3,2.7,0,364,104,Yes,Yes,No,Yes,No
+Lentils,Protein,116,9,20.1,0.4,1.8,7.9,2,369,Yes,Yes,No,Yes,Yes
+Kale,Vegetables,49,4.3,8.8,0.9,2.3,3.6,38,491,Yes,No,Yes,Yes,Yes
+Flaxseeds,Fats,534,18.3,28.9,42.2,1.6,27.3,30,813,Yes,No,Yes,Yes,Yes
+Chia Seeds,Fats,486,16.5,42.1,30.7,0,34.4,16,407,Yes,No,Yes,Yes,Yes
+Turkey Breast,Protein,135,30,0,1,0,0,45,280,Yes,Yes,No,Yes,Yes
+Asparagus,Vegetables,20,2.2,3.9,0.1,1.9,2.1,2,202,Yes,No,Yes,Yes,Yes
+Peanut Butter,Fats,588,25,20,50,9,6,432,649,No,Yes,No,No,No
+White Rice,Carbohydrates,130,2.7,28,0.3,0.1,0.4,1,35,No,Yes,No,No,Yes
+Olive Oil,Fats,884,0,0,100,0,0,2,1,No,No,Yes,Yes,Yes
+Dark Chocolate,Fats,600,8,46,43,24,11,20,715,No,No,Yes,No,Yes
+Apples,Fruits,52,0.3,13.8,0.2,10.4,2.4,1,107,Yes,No,Yes,No,Yes
